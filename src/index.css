@@ -1,0 +1,24 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #09070b;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+body, button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: #ff4fb8;
+  color: #09070b;
+}

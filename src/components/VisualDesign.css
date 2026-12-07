@@ -1,0 +1,370 @@
+
+.visual-design-content {
+  width: 100%;
+  color: #fff;
+}
+
+/* Category selector */
+
+.branch-area {
+  margin-bottom: 38px;
+}
+
+.branch-root {
+  width: fit-content;
+  margin: 0 auto;
+  padding: 12px 24px;
+  color: #fff;
+  background: #261323;
+  border: 1px solid #ff4fbd;
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+.branch-trunk {
+  width: 1px;
+  height: 20px;
+  margin: auto;
+  background: #ff4fbd;
+}
+
+.branch-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 30px;
+}
+
+.branch-button {
+  padding: 10px 18px;
+  color: #d8cbd8;
+  background: #1b141d;
+  border: 1px solid #3b293b;
+  border-radius: 999px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.branch-button:hover,
+.branch-button.active {
+  color: #fff;
+  background: #e92fa3;
+  border-color: #ff58c2;
+}
+
+/* Section heading */
+
+.carousel-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 30px 0 22px;
+}
+
+.carousel-eyebrow,
+.featured-caption p {
+  margin: 0 0 8px;
+  color: #ff67c7;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.carousel-heading h3 {
+  margin: 0;
+  font-size: clamp(25px, 4vw, 36px);
+}
+
+.carousel-heading h3 span {
+  color: #ff4fbd;
+}
+
+.carousel-subtitle {
+  margin: 8px 0 0;
+  color: #a99baa;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.carousel-count,
+.slide-counter {
+  color: #ff67c7;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* Project grid */
+
+.carousel-project-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.carousel-project-card {
+  min-width: 0;
+  padding: 8px;
+  text-align: left;
+  color: #fff;
+  background: #171018;
+  border: 1px solid #332332;
+  border-radius: 13px;
+  cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.carousel-project-card:hover {
+  transform: translateY(-4px);
+  border-color: #b94b94;
+}
+
+.carousel-project-card.selected {
+  border-color: #ff4fbd;
+  box-shadow: 0 0 18px rgba(255, 79, 189, 0.15);
+}
+
+.carousel-thumbnail {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  border-radius: 8px;
+  background: #0b080b;
+}
+
+.carousel-thumbnail img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.carousel-project-card:hover .carousel-thumbnail img {
+  transform: scale(1.04);
+}
+
+.thumbnail-number,
+.slide-count-badge {
+  position: absolute;
+  padding: 5px 7px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 5px;
+  font-size: 10px;
+}
+
+.thumbnail-number {
+  top: 7px;
+  left: 7px;
+}
+
+.slide-count-badge {
+  right: 6px;
+  bottom: 6px;
+}
+
+.carousel-card-info {
+  padding: 10px 3px 4px;
+}
+
+.carousel-card-info h4 {
+  margin: 0 0 5px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.carousel-card-info p {
+  margin: 0;
+  color: #a99baa;
+  font-size: 10px;
+}
+
+/* Selected project */
+
+.carousel-featured {
+  margin-top: 28px;
+  padding: 15px;
+  background: #100c11;
+  border: 1px solid #332332;
+  border-radius: 16px;
+}
+
+.featured-topline {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+  color: #ff67c7;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.featured-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 16px;
+}
+
+.featured-caption h3 {
+  margin: 0;
+  font-size: 22px;
+  overflow-wrap: anywhere;
+}
+
+.featured-image {
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  min-height: 180px;
+  padding: 10px;
+  background: #080608;
+  border-radius: 10px;
+}
+
+.featured-image img {
+  display: block;
+  width: 100%;
+  max-height: 650px;
+  object-fit: contain;
+  animation: slideAppear 0.3s ease;
+}
+
+/* Previous / Next buttons */
+
+.slide-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 18px;
+  color: #b7aab8;
+  font-size: 12px;
+}
+
+.slide-nav-button {
+  padding: 10px 15px;
+  color: #fff;
+  background: #211521;
+  border: 1px solid #57304e;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.slide-nav-button:hover {
+  background: #e92fa3;
+  border-color: #ff58c2;
+}
+
+/* Slide thumbnails */
+
+.slide-thumbnails {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 16px 2px 5px;
+  scrollbar-width: thin;
+  scrollbar-color: #e92fa3 #211521;
+}
+
+.slide-thumbnail {
+  position: relative;
+  flex: 0 0 75px;
+  height: 95px;
+  padding: 3px;
+  overflow: hidden;
+  background: #171018;
+  border: 1px solid #3b293b;
+  border-radius: 8px;
+  cursor: pointer;
+  opacity: 0.65;
+  transition: 0.25s ease;
+}
+
+.slide-thumbnail.active,
+.slide-thumbnail:hover {
+  opacity: 1;
+  border-color: #ff4fbd;
+}
+
+.slide-thumbnail img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.slide-thumbnail span {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  padding: 3px 5px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.8);
+  border-radius: 4px;
+  font-size: 10px;
+}
+
+@keyframes slideAppear {
+  from {
+    opacity: 0.5;
+    transform: translateY(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Tablet */
+
+@media (max-width: 750px) {
+  .carousel-project-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 500px) {
+  .carousel-project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .carousel-heading {
+    align-items: start;
+  }
+
+  .carousel-heading h3 {
+    font-size: 26px;
+  }
+
+  .carousel-featured {
+    padding: 10px;
+  }
+
+  .featured-caption h3 {
+    font-size: 18px;
+  }
+
+  .slide-navigation {
+    gap: 6px;
+    font-size: 10px;
+  }
+
+  .slide-nav-button {
+    padding: 9px 10px;
+    font-size: 11px;
+  }
+}
