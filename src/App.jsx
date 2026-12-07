@@ -213,9 +213,75 @@ function App() {
       </section>
 
       <WorkSection />
+   
+{/* TOOLS SECTION */}
+<section className="skills-section" id="skills">
+
+  <p className="section-kicker">02 / MY TOOLKIT</p>
+
+  <h2>
+    My creative <span>toolbox.</span>
+  </h2>
+
+  <p className="skills-intro">
+    A few of the tools I use to turn ideas into visuals,
+    motion and digital experiences.
+  </p>
+
+  <div className="toolkit-grid">
+
+    <div className="tool-card tool-featured">
+      <span className="tool-number">01 / DESIGN</span>
+      <div className="tool-icon">Ai</div>
+      <h3>Adobe Illustrator</h3>
+      <p>Illustration & visual design</p>
+      <span className="tool-arrow">↗</span>
+    </div>
+
+    <div className="tool-card">
+      <span className="tool-number">02 / DESIGN</span>
+      <div className="tool-icon">C</div>
+      <h3>Canva</h3>
+      <p>Social media & brand creatives</p>
+      <span className="tool-arrow">↗</span>
+    </div>
+
+    <div className="tool-card">
+      <span className="tool-number">03 / MOTION</span>
+      <div className="tool-icon">Ae</div>
+      <h3>After Effects</h3>
+      <p>Motion graphics & animation</p>
+      <span className="tool-arrow">↗</span>
+    </div>
+
+    <div className="tool-card">
+      <span className="tool-number">04 / EDITING</span>
+      <div className="tool-icon">▶</div>
+      <h3>CapCut</h3>
+      <p>Video editing & storytelling</p>
+      <span className="tool-arrow">↗</span>
+    </div>
+
+    <div className="tool-card tool-ai">
+      <span className="tool-number">05 / EXPLORATION</span>
+      <div className="tool-icon">✳</div>
+      <h3>AI Tools</h3>
+      <p>Creative exploration & AI-assisted workflows</p>
+      <span className="tool-arrow">↗</span>
+    </div>
+
+  </div>
+
+  <div className="toolkit-footer">
+    <span>TOOLS ARE JUST THE BEGINNING.</span>
+    <span>CREATIVITY DOES THE REST. ✳</span>
+  </div>
+
+</section>
+
 
       <section className="about-section" id="about">
-        <p className="section-kicker">02 / A LITTLE ABOUT ME</p>
+        <p className="section-kicker">03 / A LITTLE ABOUT ME</p>
         <h2>
           Tech brain.
           <br />
@@ -229,8 +295,101 @@ function App() {
       </section>
 
      
+{/* EXPERIENCE ROADMAP */}
+<section className="experience-section" id="experience">
+
+  <p className="section-kicker">04 / MY JOURNEY</p>
+
+  <h2>
+    The journey <span>so far.</span>
+  </h2>
+
+  <p className="experience-intro">
+    Every experience has been a step towards becoming a better creative.
+  </p>
+
+  <div className="experience-timeline">
+
+    {/* CURRENT EXPERIENCE */}
+    <article className="timeline-item">
+      <div className="timeline-side">
+        <span className="timeline-date">MAY 2026 — PRESENT</span>
+        <span className="timeline-dot current-dot"></span>
+      </div>
+
+      <div className="timeline-content">
+        <div className="timeline-card-top">
+          <span className="timeline-index">01 / CURRENT</span>
+          <span className="current-tag">Currently working</span>
+        </div>
+
+        <h3>ORU</h3>
+        <h4>Video Editor & Graphic Designer</h4>
+
+        <p>
+          Creating visual content, social media designs and video edits
+          while working on branding and digital experiences.
+        </p>
+
+        <div className="timeline-tags">
+          <span>Graphic Design</span>
+          <span>Video Editing</span>
+          <span>Branding</span>
+        </div>
+      </div>
+    </article>
+
+    {/* PREVIOUS EXPERIENCE */}
+    <article className="timeline-item">
+      <div className="timeline-side">
+        <span className="timeline-date">MAR 2026 — APR 2026</span>
+        <span className="timeline-dot"></span>
+      </div>
+
+      <div className="timeline-content">
+        <div className="timeline-card-top">
+          <span className="timeline-index">02 / BEGINNING</span>
+        </div>
+
+        <h3>Truvixo</h3>
+        <h4>Video Editor Intern</h4>
+
+        <p>
+          Worked on video editing and visual storytelling
+          for digital content.
+        </p>
+
+        <div className="timeline-tags">
+          <span>Video Editing</span>
+          <span>Visual Storytelling</span>
+        </div>
+      </div>
+    </article>
+
+    {/* FUTURE MILESTONE */}
+    <article className="timeline-item future-item">
+      <div className="timeline-side">
+        <span className="timeline-date">WHAT'S NEXT?</span>
+        <span className="timeline-dot future-dot"></span>
+      </div>
+
+      <div className="timeline-content future-content">
+        <span className="timeline-index">03 / THE ROAD AHEAD</span>
+        <h3>More to <span>create.</span></h3>
+        <p>
+          Exploring new ideas, building meaningful digital experiences
+          and growing with every project.
+        </p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+     
 <footer id="contact">
-  <p className="section-kicker">03 / HAVE SOMETHING IN MIND?</p>
+  <p className="section-kicker">05 / HAVE SOMETHING IN MIND?</p>
 
   <h2>
     Let's make

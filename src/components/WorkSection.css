@@ -496,3 +496,165 @@
     max-height: 420px;
   }
 }
+
+
+
+/* =================================
+   WORK SECTION — LIGHT MODE
+================================= */
+
+/* Main section */
+.light-mode .work-section {
+  background: #fff8fc;
+  color: #241321;
+}
+
+.light-mode .work-section::before {
+  opacity: 0.07;
+}
+
+.light-mode .work-section .section-kicker {
+  color: #c52b8c;
+}
+
+.light-mode .work-section h2 {
+  color: #241321;
+}
+
+.light-mode .work-section h2 span {
+  color: #d92d99;
+}
+
+.light-mode .work-section .section-desc {
+  color: #756775;
+}
+
+/* Category cards */
+.light-mode .creative-card {
+  color: #241321;
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(255, 63, 183, 0.09),
+      transparent 40%
+    ),
+    #ffffff;
+  border-color: #ead6e5;
+  box-shadow: 0 5px 20px rgba(90, 29, 67, 0.04);
+}
+
+.light-mode .creative-card:hover {
+  border-color: #e83caa;
+  box-shadow: 0 15px 40px rgba(255, 55, 175, 0.12);
+}
+
+.light-mode .creative-number {
+  color: #c52b8c;
+}
+
+.light-mode .creative-symbol {
+  color: #d92d99;
+  border-color: #e8a5d0;
+  background: linear-gradient(135deg, #ffe5f4, #fff5fb);
+}
+
+.light-mode .creative-card h3 {
+  color: #241321;
+}
+
+.light-mode .creative-card p {
+  color: #756775;
+}
+
+.light-mode .creative-open {
+  color: #c52b8c;
+}
+
+/* Modal overlay */
+.light-mode .work-overlay {
+  background: rgba(36, 19, 33, 0.55);
+}
+
+/* Modal */
+.light-mode .work-modal {
+  background: #fff8fc;
+  color: #241321;
+  border-color: #e8c5dc;
+  box-shadow: 0 25px 100px rgba(50, 20, 45, 0.2);
+}
+
+.light-mode .work-close {
+  background: #f7e4f1;
+  color: #241321;
+  border-color: #e8a5d0;
+}
+
+.light-mode .work-close:hover {
+  background: #e92fa3;
+  color: #fff;
+}
+
+.light-mode .work-modal h2 {
+  color: #241321;
+}
+
+.light-mode .work-modal h2 span {
+  color: #d92d99;
+}
+
+.light-mode .work-modal > p {
+  color: #756775;
+}
+
+/* Project selector buttons */
+.light-mode .branch-button {
+  color: #59475b;
+  background: #fffafd;
+  border-color: #ead6e5;
+}
+
+.light-mode .branch-button:hover,
+.light-mode .branch-button.active {
+  color: #fff;
+  background: #e92fa3;
+  border-color: #e92fa3;
+}
+
+/* Project previews */
+.light-mode .project-preview {
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(255, 64, 183, 0.08),
+      transparent 55%
+    ),
+    #ffffff;
+  border-color: #ead6e5;
+}
+
+.light-mode .project-preview h3 {
+  color: #c52b8c;
+}
+
+.light-mode .project-preview p,
+.light-mode .preview-empty {
+  color: #756775;
+}
+
+/* Coming soon */
+.light-mode .coming-soon {
+  background: #fffafd;
+  border-color: #dca5c9;
+}
+
+.light-mode .coming-soon span {
+  color: #c52b8c;
+}
+
+.light-mode .coming-soon h3 {
+  color: #241321;
+}
+
+.light-mode .coming-soon p {
+  color: #756775;
+}
