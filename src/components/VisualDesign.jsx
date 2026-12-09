@@ -120,6 +120,11 @@ const branches = {
       category: "Adobe Illustrator",
       slides: ["/projects/branding-5.png"],
     },
+     {
+      title: "Illustrtion - 6",
+      category: "Adobe Illustrator",
+      slides: ["/projects/branding-6.png"],
+    },
   ],
 };
 
